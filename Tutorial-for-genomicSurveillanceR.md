@@ -33,7 +33,7 @@ First, execute the pre-processing steps to compute alignement (mafft) and calcul
 #  Analysis
 ### Number of cases per period and per sex (male/female)
 
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjedDPO-8KCLf3UMUakjISwwaiXd7v3IF37VsSZMwMm14nQBp3pDbxfrzMKG1C7FvvjW9J6grWG6pxjEXhc9F3ASc1nPo0qX468kePY1KOyqSGoL7i3a9R9oBXS7OW1bcPIuNAz1Ya4ME9EL1Xsvw9icVpeuLZ7q_JFonx8EjT0z3MugoHmw18EXXBc/s900/plot_number_of_cases_per_period.png) 
+![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhAxgximn42GdZB_1iskWfZnhg8jivOvJVrwB1X4JiY2wTB3jHBfjlV-zNtPp4n97b_ZkOyRnPwbTJfR9I-gl-bo6Bq-H9nKYGhWQOs8d83FQrGsjWBmgxuzJQOMZhXiAUiUgPslY-YMrGEBNkrhlD1bCKZMJrxehOmz-b1WI4Mh89t5eY5_EXO5ydA/s2400/plot_number_of_cases_per_period.png)
 
 ### Number of cases per age group and per sex (male/female)
 
