@@ -31,18 +31,20 @@ fasttree -nt $aln_path > $tree_path
 First, execute the pre-processing steps to compute alignement (mafft) and calculate tree (fasttree). Second, follow genomicSurveillanceR.script steps.
 
 ###  Analysis
-Number of cases per week and per sex (male/female) 
+# Number of cases per week and per sex (male/female) 
 
-Number of cases per age group and per sex (male/female)
+# Number of cases per age group and per sex (male/female)
 
-Number of cases per city and per sex (male/female)
+# Number of cases per city and per sex (male/female)
 
-Temporal distribution of lineages
+https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjZmLS495qM7rde_wGMpjP71nb0xhTJzbJE4zp6iwV4bDP8U8O0N7cUHzDg9ZBQlwKSWH6lOptX__5bcVE71SYgW2hmSXxyat2YnIlO5ux3ennh3o8JyFD59qVWg3qL6Hhza9GPxx-5VrV8YiGZ4G1vTDfV7b7FUb_7P3sMLkDNTRwOX1O4CjcsTVSQ/s900/plot_Numero%20de_casos_por_cidade.png
 
-Temporal frequency of lineages
+# Temporal distribution of lineages
 
-Principal component of samples per lineage
+# Temporal frequency of lineages
 
-Outlier analyses (possible new variant)
+# Principal component of samples per lineage
+
+# Outlier analyses (possible new variant)
 
 
