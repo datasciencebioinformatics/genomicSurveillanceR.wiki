@@ -3,7 +3,7 @@
 # genomicSurveillanceR 
 Script for bioinformatics of genomic surveillance from GISAID database. In the example, GISAID data from the Brazilian state of Sao Paulo (11-2022 to 04-2023) will be used.
 
-### Prerequisites
+### Installation and pre-requisites
 sudo apt-get install mafft
 
 sudo apt-get install fasttree
@@ -13,8 +13,9 @@ sudo apt-get install r-base
 R libraries are described in the .r file
 
 ## Pre-processing
-### Input and output
 fasta_path="./1684404410482.sequences.fasta"
+
+metadata_path="./1684404410482.metadata.tsv"
 
 aln_path="./1684404410482.sequences.aln"
 
@@ -42,6 +43,6 @@ Temporal frequency of lineages
 
 Principal component of samples per lineage
 
-Outliners analises (possible new variant)
+Outlier analyses (possible new variant)
 
 
