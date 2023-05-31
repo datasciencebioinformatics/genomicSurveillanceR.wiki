@@ -31,17 +31,25 @@ fasttree -nt $aln_path > $tree_path
 First, execute the pre-processing steps to compute alignement (mafft) and calculate tree (fasttree). Second, follow genomicSurveillanceR.script steps.
 
 ###  Analysis
-# Number of cases per week and per sex (male/female) 
+# Number of cases per period and per sex (male/female)
+
+https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjedDPO-8KCLf3UMUakjISwwaiXd7v3IF37VsSZMwMm14nQBp3pDbxfrzMKG1C7FvvjW9J6grWG6pxjEXhc9F3ASc1nPo0qX468kePY1KOyqSGoL7i3a9R9oBXS7OW1bcPIuNAz1Ya4ME9EL1Xsvw9icVpeuLZ7q_JFonx8EjT0z3MugoHmw18EXXBc/s900/plot_number_of_cases_per_period.png 
 
 # Number of cases per age group and per sex (male/female)
 
+https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcFnOG3wJS_gcu7OHf4HeRNCkhCHH2HCrqj6VIbcaUQMVqujNnCvKCzQ5o7uv5mxqUUQk0fbrVmc-3CmY884gHTYrgL8m72nGe4ayWvWIla-o_XIgjCKPiX_ohdp-p94N1vaERq4vJcTfD3la6f5ysE29bZapMS3_X370ahTB1lg9z5sZSAXDxLfaa/s900/plot_number_of_cases_per_age_group.png
+
 # Number of cases per city and per sex (male/female)
 
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjZmLS495qM7rde_wGMpjP71nb0xhTJzbJE4zp6iwV4bDP8U8O0N7cUHzDg9ZBQlwKSWH6lOptX__5bcVE71SYgW2hmSXxyat2YnIlO5ux3ennh3o8JyFD59qVWg3qL6Hhza9GPxx-5VrV8YiGZ4G1vTDfV7b7FUb_7P3sMLkDNTRwOX1O4CjcsTVSQ/s900/plot_Numero%20de_casos_por_cidade.png)
+https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEglXNfSF0fhWvADQAzV4pY36Rn07dfBNzmDEqXxOqqc-0zkACPUh2eGvSAV90HUhFknAG1Nv6K2hUljfJDS3ALlZ-OCqcVmPjL39QwZuqvSZgS9Vf113S1FzCHQTyFA4OJ9XYcgBQgCiCyjW4dU3okBilX_hAZxkZ-STvuS0agHGyo0F_Bw2QkJ5fIj/s900/plot_Numero%20de_casos_por_cidade.png
 
 # Temporal distribution of lineages
 
-# Temporal frequency of lineages
+https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjhSFf6-usViD9su19Fmpu0h1kj-f-ZuZ_JCpodF3DaMFea4VQr_4Nen9TuUY57TEARLYg8sIS6amWQzvCyO0rxwJ5Zft6OYmpf1oN7_qJtLXNvn4A7oTjzStW9nHrmoHlGN8Fn-XjXdwiws4JS0jkg1ayokqpu5TVsvATl5hlQciBybu6a7zGNCkWQ/s3000/plot_scheme_of_lineage_distribution.png
+
+# Scheme for frequency of lineages
+
+https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjhSFf6-usViD9su19Fmpu0h1kj-f-ZuZ_JCpodF3DaMFea4VQr_4Nen9TuUY57TEARLYg8sIS6amWQzvCyO0rxwJ5Zft6OYmpf1oN7_qJtLXNvn4A7oTjzStW9nHrmoHlGN8Fn-XjXdwiws4JS0jkg1ayokqpu5TVsvATl5hlQciBybu6a7zGNCkWQ/s3000/plot_scheme_of_lineage_distribution.png
 
 # Principal component of samples per lineage
 
