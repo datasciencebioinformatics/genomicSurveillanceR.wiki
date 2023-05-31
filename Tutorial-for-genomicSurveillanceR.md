@@ -37,11 +37,11 @@ First, execute the pre-processing steps to compute alignement (mafft) and calcul
 
 ### Number of cases per age group and per sex (male/female)
 
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcFnOG3wJS_gcu7OHf4HeRNCkhCHH2HCrqj6VIbcaUQMVqujNnCvKCzQ5o7uv5mxqUUQk0fbrVmc-3CmY884gHTYrgL8m72nGe4ayWvWIla-o_XIgjCKPiX_ohdp-p94N1vaERq4vJcTfD3la6f5ysE29bZapMS3_X370ahTB1lg9z5sZSAXDxLfaa/s900/plot_number_of_cases_per_age_group.png)
+![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEit5gzWYp-4fgKhZHoQUCdREPjI0_bfVxsmRW7NgnvGgNVmkFoTRudttv9hqccY74XfIyMP4ierENLiPVaCO0FuOSGItSKL680IjIwrxTOIcThgESYj1-X47iPzxkms-UTjJ--DzhI6n0ECn1f6Iw5J391OaD0gZXJjaD0H6z94nb7R6VSPJ8MsciOh/s2400/plot_number_of_cases_per_age_group.png)
 
 ### Number of cases per city and per sex (male/female)
 
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEglXNfSF0fhWvADQAzV4pY36Rn07dfBNzmDEqXxOqqc-0zkACPUh2eGvSAV90HUhFknAG1Nv6K2hUljfJDS3ALlZ-OCqcVmPjL39QwZuqvSZgS9Vf113S1FzCHQTyFA4OJ9XYcgBQgCiCyjW4dU3okBilX_hAZxkZ-STvuS0agHGyo0F_Bw2QkJ5fIj/s900/plot_Numero%20de_casos_por_cidade.png)
+![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhAxgximn42GdZB_1iskWfZnhg8jivOvJVrwB1X4JiY2wTB3jHBfjlV-zNtPp4n97b_ZkOyRnPwbTJfR9I-gl-bo6Bq-H9nKYGhWQOs8d83FQrGsjWBmgxuzJQOMZhXiAUiUgPslY-YMrGEBNkrhlD1bCKZMJrxehOmz-b1WI4Mh89t5eY5_EXO5ydA/s2400/plot_number_of_cases_per_period.png)
 
 ### Temporal distribution of lineages
 
